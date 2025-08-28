@@ -1,0 +1,16 @@
+{
+  "name": "app",
+  "private": true,
+  "devDependencies": {
+    "esbuild": "^0.25.9"
+  },
+  "scripts": {
+    "build": "esbuild app/javascript/*.* --bundle --sourcemap --format=esm --outdir=app/assets/builds --public-path=/assets --external:fs --external:os --external:path --external:child_process --external:crypto --external:tty --external:esbuild"
+  },
+  "dependencies": {
+    "@hotwired/stimulus": "^3.2.2",
+    "@hotwired/turbo-rails": "^8.0.16",
+    "@mediapipe/tasks-genai": "^0.10.24",
+    "@mediapipe/tasks-vision": "^0.10.22-rc.20250304"
+  }
+}

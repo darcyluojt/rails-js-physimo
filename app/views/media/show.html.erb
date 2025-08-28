@@ -1,0 +1,5 @@
+<div
+  data-controller="media"
+  data-action="click->media#overlay">
+  <%= image_tag @medium.photo.url, alt: @medium.photo.filename, data: { media_target: "photo" } %>
+</div>

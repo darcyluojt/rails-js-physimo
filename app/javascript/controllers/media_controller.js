@@ -1,14 +1,14 @@
 import { Controller } from "@hotwired/stimulus"
-import {
-  PoseLandmarker,
-  FilesetResolver,
-  DrawingUtils
-} from "@mediapipe/tasks-vision"
-import { initialize } from "esbuild";
+export { createPoseLandmarker } from "./mediapipe/setup.js"
 
 // Connects to data-controller="media"
 export default class extends Controller {
   static targets = ["photo"]
+
+  initialize() {
+    createPoseLandmarker()
+  }
+
   connect() {
     console.log("Hello from media controller")
     console.log(this.photoTarget)
@@ -18,25 +18,7 @@ export default class extends Controller {
     console.log("Overlay function called")
     console.log(this.photoTarget)
   }
-  // let poseLandmarker: PoseLandmarker = undefined;
 
-  // let enableWebcamButton: HTMLButtonElement;
-  // let webcamRunning: Boolean = false;
-
-//   initialize() {
-//     let runningMode = "IMAGE";
-//     const vision = await FilesetResolver.forVisionTasks(
-//       "./node_modules/@mediapipe/tasks-vision/wasm"
-//     );
-//     poseLandmarker = await PoseLandmarker.createFromOptions(vision, {
-//     baseOptions: {
-//       modelAssetPath: app/assets/mediapipe/pose_landmarker_heavy.task,
-//       delegate: "GPU"
-//     },
-//     runningMode: runningMode,
-//     numPoses: 1
-//   });
-// }
 
 //   overlay() {
 //      poseLandmarker.detect(event.target, (result) => {

@@ -7,5 +7,8 @@ import { application } from "./application"
 import HelloController from "./hello_controller"
 application.register("hello", HelloController)
 
-import MediaController from "./media_controller"
-application.register("media", MediaController)
+// import MediaController from "./media_controller"
+// application.register("media", MediaController)
+
+import PreviewsController from "./previews_controller"
+application.register("previews", PreviewsController)

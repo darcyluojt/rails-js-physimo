@@ -1,0 +1,16 @@
+<div data-controller="previews">
+  <%= form.label :photo, style: "display: block" %>
+  <%= form.file_field :photo,
+    data: {
+      previews_target: "input",
+      action: "change->previews#preview"}
+      %>
+  <div style="margin-top: 10px;">
+    <%= image_tag "",
+      data: {
+        previews_target: "preview",
+        media_target: "photo",
+      } %>
+    <span data-previews-target="notice"></span>
+  </div>
+</div>

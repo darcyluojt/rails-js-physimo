@@ -1,23 +1,25 @@
-import { Controller } from "@hotwired/stimulus"
-export { createPoseLandmarker } from "./mediapipe/setup.js"
+// import { Controller } from "@hotwired/stimulus"
+// import { createPoseLandmarker, detectPose } from "./mediapipe/setup.js"
+// import { PoseLandmarker } from "@mediapipe/tasks-vision";
 
-// Connects to data-controller="media"
-export default class extends Controller {
-  static targets = ["photo"]
+// // Connects to data-controller="media"
+// export default class extends Controller {
+//   static targets = ["photo"]
 
-  initialize() {
-    createPoseLandmarker()
-  }
+//   initialize() {
+//      createPoseLandmarker()
+//   }
 
-  connect() {
-    console.log("Hello from media controller")
-    console.log(this.photoTarget)
-  }
+//   connect() {
+//     console.log("Hello from media controller")
+//     console.log(this.photoTarget)
+//   }
 
-  overlay() {
-    console.log("Overlay function called")
-    console.log(this.photoTarget)
-  }
+
+
+  // overlay() {
+
+  // }
 
 
 //   overlay() {

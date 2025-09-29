@@ -1,7 +1,8 @@
 Rails.application.routes.draw do
-  resources :media, only: [:index, :new, :create, :show]
+  resources :media_items, only: [:index, :new, :create, :show]
   resource :session
   resources :passwords, param: :token
+  root "media_items#index"
   # Define your application routes per the DSL in https://guides.rubyonrails.org/routing.html
 
   # Reveal health status on /up that returns 200 if the app boots with no exceptions, otherwise 500.

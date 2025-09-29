@@ -8,7 +8,7 @@ const createPoseLandmarker = async () => {
   );
   poseLandmarker = await PoseLandmarker.createFromOptions(vision, {
     baseOptions: {
-      modelAssetPath: `https://storage.app/assets/mediapipe/pose_landmarker_heavy.task`,
+      modelAssetPath: `/mediapipe/pose_landmarker_heavy.task`,
       delegate: "GPU"
     },
     runningMode: "IMAGE",

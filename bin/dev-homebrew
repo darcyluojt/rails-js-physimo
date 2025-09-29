@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+
+# Use Homebrew Ruby instead of rbenv
+export PATH="/opt/homebrew/lib/ruby/gems/3.4.0/bin:/opt/homebrew/opt/ruby/bin:$(echo $PATH | sed 's|:/Users/darcyluo/.rbenv/shims||g' | sed 's|:/Users/darcyluo/.rbenv/bin||g')"
+
+exec bin/dev "$@"
